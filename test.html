@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF9F6">
+  <meta name="description" content="Creative direction and performance growth for leading fashion brands. Freelance Head of Social Media & Brand Strategy.">
+  <title>[YOUR NAME] — Social Media &amp; Brand Strategy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #FAF9F6;
+      --ink: #1A1A1A;
+      --muted: #77736D;
+      --line: #E5E2DC;
+      --sand: #F3F1ED;
+      --accent: #86745F;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Inter", Arial, sans-serif;
+      --page-width: 1280px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 92px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 14px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { color: inherit; font: inherit; }
+
+    .wrap {
+      width: min(calc(100% - 64px), var(--page-width));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgb(250 249 246 / 92%);
+      border-bottom: 1px solid rgb(229 226 220 / 80%);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .wordmark {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .14em;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(18px, 3vw, 42px);
+      color: #55514C;
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .nav-links a:not(.nav-cta):hover,
+    .footer-links a:hover { color: var(--accent); }
+
+    .nav-cta,
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      padding: 12px 20px;
+      transition: background .2s ease, color .2s ease, border-color .2s ease;
+      cursor: pointer;
+    }
+
+    .nav-cta {
+      padding: 9px 17px;
+      color: var(--ink);
+      text-transform: none;
+      letter-spacing: .02em;
+    }
+
+    .nav-cta:hover,
+    .button-dark {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .button-dark:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .button-light {
+      border-color: var(--line);
+      background: transparent;
+    }
+
+    .button-light:hover {
+      border-color: var(--ink);
+      background: var(--sand);
+    }
+
+    .hero {
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      padding: 100px 0 110px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-inner { max-width: 910px; }
+
+    .eyebrow,
+    .section-kicker,
+    .meta-label {
+      color: var(--accent);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .17em;
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      max-width: 900px;
+      margin: 24px 0 22px;
+      font-family: var(--serif);
+      font-size: clamp(54px, 8vw, 100px);
+      font-weight: 400;
+      letter-spacing: -.045em;
+      line-height: .96;
+    }
+
+    .hero-copy {
+      max-width: 640px;
+      color: #625E58;
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .section {
+      padding: 108px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 44px;
+    }
+
+    .section-heading h2,
+    .contact h2 {
+      margin: 10px 0 0;
+      font-family: var(--serif);
+      font-size: clamp(42px, 6vw, 68px);
+      font-weight: 400;
+      letter-spacing: -.035em;
+      line-height: 1;
+    }
+
+    .section-intro {
+      max-width: 410px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .roster-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .roster-card {
+      min-height: 235px;
+      padding: 27px 28px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .roster-card h3 {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .roster-card ul {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-family: var(--serif);
+      font-size: 25px;
+      line-height: 1.15;
+    }
+
+    .roster-card li small {
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 10px;
+      letter-spacing: .04em;
+    }
+
+    .workflow-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+    }
+
+    .workflow-card {
+      min-height: 260px;
+      padding: 27px 24px;
+      background: var(--paper);
+    }
+
+    .workflow-number {
+      color: var(--accent);
+      font-family: var(--serif);
+      font-size: 30px;
+    }
+
+    .workflow-card h3 {
+      max-width: 230px;
+      margin: 28px 0 12px;
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 500;
+      line-height: 1.1;
+    }
+
+    .workflow-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .work-section { padding-bottom: 120px; }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 48px;
+    }
+
+    .filter-button {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 9px 15px;
+      background: transparent;
+      color: #625E58;
+      font-size: 11px;
+      cursor: pointer;
+      transition: .2s ease;
+    }
+
+    .filter-button:hover,
+    .filter-button[aria-pressed="true"] {
+      border-color: var(--ink);
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .showcase {
+      margin-top: 70px;
+      padding-top: 38px;
+      border-top: 1px solid var(--line);
+    }
+
+    .showcase:first-of-type { margin-top: 0; }
+    .showcase[hidden] { display: none; }
+
+    .showcase-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(250px, 390px);
+      gap: 35px;
+      margin-bottom: 26px;
+    }
+
+    .showcase-index {
+      margin-bottom: 8px;
+      color: var(--accent);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .showcase h3 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(32px, 4vw, 47px);
+      font-weight: 400;
+      letter-spacing: -.025em;
+      line-height: 1.05;
+    }
+
+    .category-tag {
+      display: inline-block;
+      margin-top: 13px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 5px 10px;
+      color: var(--muted);
+      font-size: 9px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .showcase-detail {
+      display: grid;
+      align-content: start;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    .showcase-detail p { margin: 0; }
+
+    .showcase-detail strong {
+      color: var(--ink);
+      font-size: 9px;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .reel-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      align-items: start;
+    }
+
+    .reel-card,
+    .youtube-card {
+      min-width: 0;
+      padding: 12px;
+      background: var(--sand);
+    }
+
+    .reel-label {
+      display: inline-block;
+      margin: 0 0 9px 2px;
+      color: #6C655C;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .instagram-frame {
+      display: flex;
+      justify-content: center;
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    .instagram-media {
+      width: 100% !important;
+      min-width: 0 !important;
+      max-width: 540px !important;
+      margin: 0 auto !important;
+      background: var(--paper) !important;
+      border: 0 !important;
+      border-radius: 2px !important;
+      box-shadow: none !important;
+    }
+
+    .reel-grid-featured {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+
+    .reel-grid-featured .reel-card:nth-child(-n+2) { grid-column: span 3; }
+    .reel-grid-featured .reel-card:nth-child(n+3) { grid-column: span 2; }
+    .reel-grid-featured .instagram-media { max-width: 460px !important; }
+    .reel-grid-featured .reel-card:nth-child(-n+2) .instagram-frame,
+    .reel-grid-featured .reel-card:nth-child(-n+2) .instagram-media { min-height: 320px; }
+    .reel-grid-featured .reel-card:nth-child(-n+2) .instagram-media { max-width: 540px !important; }
+
+    .reel-card.is-placeholder {
+      min-height: 360px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .placeholder-panel {
+      flex: 1;
+      min-height: 300px;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      border: 1px dashed #C9C3B9;
+      background: linear-gradient(145deg, rgb(255 255 255 / 55%), transparent 58%), var(--sand);
+      text-align: center;
+    }
+
+    .placeholder-panel span,
+    .youtube-placeholder span {
+      display: block;
+      color: var(--accent);
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .placeholder-panel strong {
+      display: block;
+      margin-top: 7px;
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 400;
+      line-height: 1.1;
+    }
+
+    .youtube-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: #E7E3DC;
+    }
+
+    .youtube-frame iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .youtube-placeholder {
+      display: grid;
+      place-items: center;
+      height: 100%;
+      padding: 20px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .youtube-placeholder strong {
+      display: block;
+      margin-top: 7px;
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 23px;
+      font-weight: 400;
+    }
+
+    .expand-row {
+      display: flex;
+      justify-content: center;
+      margin-top: 22px;
+    }
+
+    .expand-button {
+      border: 0;
+      border-bottom: 1px solid var(--accent);
+      padding: 7px 2px;
+      background: transparent;
+      color: var(--ink);
+      font-size: 11px;
+      cursor: pointer;
+    }
+
+    .expand-button:hover { color: var(--accent); }
+
+    .contact {
+      padding: 112px 0;
+      background: var(--sand);
+      text-align: center;
+    }
+
+    .contact h2 {
+      max-width: 760px;
+      margin: 14px auto 28px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 11px;
+    }
+
+    .site-footer {
+      padding: 25px 0;
+      background: var(--sand);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border-top: 1px solid var(--line);
+      padding-top: 20px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      letter-spacing: .05em;
+    }
+
+    .toast {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 30;
+      padding: 12px 17px;
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      background: var(--ink);
+      color: var(--paper);
+      font-size: 11px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: opacity .2s ease, transform .2s ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 850px) {
+      .wrap { width: min(calc(100% - 40px), var(--page-width)); }
+      .roster-grid { grid-template-columns: repeat(2, 1fr); }
+      .workflow-grid { grid-template-columns: repeat(2, 1fr); }
+      .reel-grid,
+      .reel-grid-featured { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .reel-grid-featured .reel-card:nth-child(n) { grid-column: span 1; }
+      .showcase-head { grid-template-columns: 1fr; gap: 18px; }
+    }
+
+    @media (max-width: 600px) {
+      html { scroll-padding-top: 74px; }
+      .wrap { width: min(calc(100% - 32px), var(--page-width)); }
+      .nav { min-height: 66px; gap: 12px; }
+      .wordmark { font-size: 10px; letter-spacing: .1em; }
+      .nav-links { gap: 12px; font-size: 9px; }
+      .nav-links a:nth-child(2),
+      .nav-links a:nth-child(3) { display: none; }
+      .nav-cta { padding: 8px 12px; }
+      .hero { min-height: 570px; padding: 82px 0; }
+      .hero h1 { font-size: clamp(49px, 15vw, 72px); }
+      .hero-copy { font-size: 13px; }
+      .section { padding: 76px 0; }
+      .section-heading { display: block; margin-bottom: 30px; }
+      .section-intro { margin-top: 15px; }
+      .roster-grid,
+      .workflow-grid,
+      .reel-grid,
+      .reel-grid-featured { grid-template-columns: 1fr; }
+      .roster-card { min-height: auto; }
+      .workflow-card { min-height: auto; padding: 22px; }
+      .workflow-card h3 { margin-top: 17px; }
+      .work-section { padding-bottom: 80px; }
+      .filter-bar { gap: 7px; margin-bottom: 34px; }
+      .filter-button { padding: 8px 11px; font-size: 10px; }
+      .showcase { margin-top: 48px; padding-top: 27px; }
+      .reel-grid-featured .reel-card:nth-child(n) { grid-column: auto; }
+      .reel-grid-featured .reel-card:nth-child(-n+2) .instagram-frame,
+      .reel-grid-featured .reel-card:nth-child(-n+2) .instagram-media { min-height: 0; }
+      .reel-card,
+      .youtube-card { padding: 9px; }
+      .contact { padding: 82px 0; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="wordmark" href="#" aria-label="Home">[YOUR NAME]</a>
+      <div class="nav-links">
+        <a href="#brands">Brands</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#campaigns">Campaigns</a>
+        <a class="nav-cta" href="#contact">Let's Talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner wrap">
+        <div class="eyebrow">Head of Social Media &amp; Brand Strategy • Freelance</div>
+        <h1>Creative Direction &amp; Performance Growth for Leading Fashion Brands.</h1>
+        <p class="hero-copy">
+          End-to-end creative ideation, script writing, shoot direction, post-production collaboration, and paid amplification across Meta (Instagram) and YouTube.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#campaigns">View Campaigns</a>
+          <a class="button button-light" href="mailto:your.email@example.com?subject=Discovery%20Call">Book a Discovery Call</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="brands">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Selected brand experience</div>
+            <h2>Brands &amp; properties</h2>
+          </div>
+          <p class="section-intro">A considered mix of heritage retail, contemporary apparel, jewelry, and community-led brand properties.</p>
+        </div>
+
+        <div class="roster-grid">
+          <article class="roster-card">
+            <h3>Heritage Fashion &amp; Retail</h3>
+            <ul>
+              <li>Pothys <small>Official YouTube</small></li>
+              <li>Sarathas <small>Trichy</small></li>
+              <li>Sri Ganapathy Mart <small>Coimbatore</small></li>
+            </ul>
+          </article>
+          <article class="roster-card">
+            <h3>Menswear &amp; Contemporary Apparel</h3>
+            <ul>
+              <li>Otto Menswear</li>
+              <li>Minister White <small>Dhotis &amp; Shirts</small></li>
+            </ul>
+          </article>
+          <article class="roster-card">
+            <h3>Brand Properties &amp; Jewelry</h3>
+            <ul>
+              <li>Pothys Swarnamahal Digi Gold</li>
+              <li>Daughters of Pothys</li>
+              <li>Pillars of Pothys</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capabilities">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">From first thought to final cut</div>
+            <h2>End-to-end capabilities</h2>
+          </div>
+          <p class="section-intro">One creative partner across the full campaign lifecycle, with brand storytelling and performance working in tandem.</p>
+        </div>
+
+        <div class="workflow-grid">
+          <article class="workflow-card">
+            <div class="workflow-number">01.</div>
+            <h3>Creative Ideation &amp; Script Writing</h3>
+            <p>Campaign concepting, cultural trend mapping, hook development, and script writing tailored for apparel and retail audiences.</p>
+          </article>
+          <article class="workflow-card">
+            <div class="workflow-number">02.</div>
+            <h3>Pre-Production &amp; Direction</h3>
+            <p>Shoot planning, casting and styling alignment, and on-set creative direction.</p>
+          </article>
+          <article class="workflow-card">
+            <div class="workflow-number">03.</div>
+            <h3>Post-Production Collaboration</h3>
+            <p>Hands-on collaboration with editors on pacing, visual storytelling, sound design, and final cuts.</p>
+          </article>
+          <article class="workflow-card">
+            <div class="workflow-number">04.</div>
+            <h3>Execution, Posting &amp; Boosting</h3>
+            <p>Channel execution, strategic posting, and targeted ad boosting via Meta (Instagram) and YouTube.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work-section" id="campaigns">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Selected work</div>
+            <h2>Featured campaigns</h2>
+          </div>
+          <p class="section-intro">Campaign thinking, creative direction, and content built to make an impression—and move an audience.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter campaigns">
+          <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All Work</button>
+          <button class="filter-button" type="button" data-filter="campaign" aria-pressed="false">Campaign Master Shoots</button>
+          <button class="filter-button" type="button" data-filter="properties" aria-pressed="false">Brand Properties &amp; Jewelry</button>
+          <button class="filter-button" type="button" data-filter="menswear" aria-pressed="false">Menswear</button>
+          <button class="filter-button" type="button" data-filter="regional" aria-pressed="false">Regional Retail</button>
+          <button class="filter-button" type="button" data-filter="influencer" aria-pressed="false">Influencer Campaigns</button>
+        </div>
+
+        <article class="showcase" data-category="campaign">
+          <div class="showcase-head">
+            <div>
+              <div class="showcase-index">Showcase 01</div>
+              <h3>Campaign Master Shoots — Festive &amp; Tentpole Flagships</h3>
+              <span class="category-tag">Campaign Master Shoots</span>
+            </div>
+            <div class="showcase-detail">
+              <p><strong>Scope</strong><br>Creative Ideation, Script Writing, Pre-Production, On-Set Direction, Post-Production Collaboration &amp; Meta (Instagram) Amplification.</p>
+              <p><strong>Brief</strong><br>High-production seasonal and festive tentpole films crafted to capture cultural emotion, showcase apparel collections, and drive peak retail footfall.</p>
+            </div>
+          </div>
+
+          <div class="reel-grid reel-grid-featured">
+            <div class="reel-card">
+              <span class="reel-label">Diwali Campaign</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dd3ZZ1FTFXg/?evlk=ODJ0eXc3dTJmcThj" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Dussehra Campaign</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Ddf84KtzHi-/?lqvp=eDduYWlqejJkb2Zt" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Aadi Campaign</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DaxZSA-yrss/?avpt=ejQxMmRjdGFzemlz" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Aadi Thiruvizha</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DaR9jOWy1-l/?dmpr=Z2c3am8wZ2I2aHB6" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Christmas Campaign</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgwTMZohnVU/?fqnt=MTg2dXV2czk1bGNtag==" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="showcase" data-category="properties">
+          <div class="showcase-head">
+            <div>
+              <div class="showcase-index">Showcase 02</div>
+              <h3>Daughters of Pothys</h3>
+              <span class="category-tag">Brand Properties &amp; Jewelry</span>
+            </div>
+            <div class="showcase-detail">
+              <p><strong>Scope</strong><br>Brand Storytelling, Creative Ideation, Script Writing, Shoot Direction, Post-Production &amp; Instagram Execution.</p>
+              <p><strong>Brief</strong><br>Community-led fashion and lifestyle storytelling celebrating modern women, heritage weaves, and contemporary styling.</p>
+            </div>
+          </div>
+
+          <div class="reel-grid" id="daughters-reels">
+            <div class="reel-card">
+              <span class="reel-label">Daughters of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dg45TgUzA-w/?hvrq=NXM1bHcyMzhpYzRo" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Daughters of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dfmj_F8TtoT/?evlk=MWd4Y3ViNXp1YmxyNw==" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Daughters of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dey4bEOT8oF/?avpt=MTAxcjhtMGhrdThjNA==" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Daughters of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DeRuGHWP7UI/?jplx=dTV5dWhwZnVnMm9r" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Daughters of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DeCFRkaTJP4/?hvrq=MWtreWkwMndjeGQ4NA==" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Daughters of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Da7uV75z8FL/?knvt=emxyMjdhaXpieW9m" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+
+            <!-- The remaining four embeds are held in templates and added only when requested. -->
+            <template class="reel-template">
+              <div class="reel-card">
+                <span class="reel-label">Daughters of Pothys</span>
+                <div class="instagram-frame">
+                  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Da2uAK6TEAv/?evlk=a3piZzdsNnd1bHVx" data-instgrm-version="14"></blockquote>
+                </div>
+              </div>
+            </template>
+            <template class="reel-template">
+              <div class="reel-card">
+                <span class="reel-label">Daughters of Pothys</span>
+                <div class="instagram-frame">
+                  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DWWB9rbhqr6/?evlk=MTYydml3c2k2MmgweQ==" data-instgrm-version="14"></blockquote>
+                </div>
+              </div>
+            </template>
+            <template class="reel-template">
+              <div class="reel-card">
+                <span class="reel-label">Daughters of Pothys</span>
+                <div class="instagram-frame">
+                  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DVVtZaJEwbd/?gwpx=MXJhc282OThycWRhZw==" data-instgrm-version="14"></blockquote>
+                </div>
+              </div>
+            </template>
+            <template class="reel-template">
+              <div class="reel-card">
+                <span class="reel-label">Daughters of Pothys</span>
+                <div class="instagram-frame">
+                  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DTsVxJvD_8k/?lqvp=aWpscWdraXlmNW5t" data-instgrm-version="14"></blockquote>
+                </div>
+              </div>
+            </template>
+          </div>
+          <div class="expand-row">
+            <button class="expand-button" id="reels-toggle" type="button" aria-expanded="false">View All 10 Reels +</button>
+          </div>
+        </article>
+
+        <article class="showcase" data-category="properties">
+          <div class="showcase-head">
+            <div>
+              <div class="showcase-index">Showcase 03</div>
+              <h3>Pothys Swarnamahal Digi Gold</h3>
+              <span class="category-tag">Brand Properties &amp; Jewelry</span>
+            </div>
+            <div class="showcase-detail">
+              <p><strong>Scope</strong><br>Creative Ideation, Script Writing, Direction, Pre &amp; Post-Production, Publishing &amp; Meta (Instagram) Boosting.</p>
+              <p><strong>Brief</strong><br>Translating traditional gold-buying trust into modern, hook-driven digital gold campaigns to drive consumer awareness and scheme adoption.</p>
+            </div>
+          </div>
+
+          <div class="reel-grid reel-grid-featured">
+            <div class="reel-card">
+              <span class="reel-label">Pothys Swarnamahal Digi Gold</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dg7N4xYNSDN/" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Pothys Swarnamahal Digi Gold</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgsJZ1yN2bn/" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Pothys Swarnamahal Digi Gold</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DePKnSANbeZ/" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Pothys Swarnamahal Digi Gold</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DcVxwLttkLL/" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Pothys Swarnamahal Digi Gold</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Ddjm77cNMlO/" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="showcase" data-category="properties">
+          <div class="showcase-head">
+            <div>
+              <div class="showcase-index">Showcase 04</div>
+              <h3>Pillars of Pothys</h3>
+              <span class="category-tag">Brand Properties &amp; Jewelry</span>
+            </div>
+            <div class="showcase-detail">
+              <p><strong>Scope</strong><br>Brand Property Storytelling, Creative Ideation, Script Writing, Direction &amp; Instagram Execution.</p>
+              <p><strong>Brief</strong><br>A content series showcasing the people, ideas, and distinctive stories behind the Pillars of Pothys brand property.</p>
+            </div>
+          </div>
+
+          <div class="reel-grid">
+            <div class="reel-card">
+              <span class="reel-label">Pillars of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dg2NdIJS-BM/?gwpx=MTN4Z3B5bDIyd3JjMA==" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Pillars of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgVDbaNSXVk/?avpt=YXc0eHJ2MHV0YWJx" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Pillars of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgARNjkyFG5/?fqnt=MWZsdmM3ZGxwZXZwYw==" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Pillars of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DfuN9vyS6hQ/?gwpx=MXJsaG0zdGN2MnY5YQ==" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Pillars of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DerD4eXyPWS/?jplx=ZWlqcmlrZGNlc3Jp" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Pillars of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DePMoklybJa/?lqvp=MXJncGFpbnJzcmRpbw==" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Pillars of Pothys</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DeJzJo5Sna-/?evlk=MXM1Y3ZtMXZxeWRqdQ==" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Concept Ideation and Scripting</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DafKnwsS-n-/?evlk=MWhkN2x1dXc0ajZlYQ==" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+            <div class="reel-card">
+              <span class="reel-label">Buzzing</span>
+              <div class="instagram-frame">
+                <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DaM6ODThE5b/?gwpx=bTNzbHdmYndqa2sw" data-instgrm-version="14"></blockquote>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="showcase" data-category="menswear">
+          <div class="showcase-head">
+            <div>
+              <div class="showcase-index">Showcase 05</div>
+              <h3>Menswear &amp; Contemporary Apparel</h3>
+              <span class="category-tag">Otto Menswear &amp; Minister White</span>
+            </div>
+            <div class="showcase-detail">
+              <p><strong>Scope</strong><br>Creative Ideation, Script Writing, Shoot Direction, Post-Production, Meta &amp; YouTube Boosting.</p>
+              <p><strong>Brief</strong><br>Style-led storytelling, festive collections, and high-retention menswear campaigns engineered for reach and brand recall.</p>
+            </div>
+          </div>
+
+          <div class="reel-grid">
+            <!-- Instagram placeholder 1: replace this card with the official Instagram blockquote embed when the Reel URL is ready. -->
+            <div class="reel-card is-placeholder">
+              <span class="reel-label">Instagram Reel · Placeholder</span>
+              <div class="placeholder-panel"><div><span>Replace with Reel</span><strong>Otto Menswear<br>Campaign Film</strong></div></div>
+            </div>
+            <!-- Instagram placeholder 2: replace this card with the official Instagram blockquote embed when the Reel URL is ready. -->
+            <div class="reel-card is-placeholder">
+              <span class="reel-label">Instagram Reel · Placeholder</span>
+              <div class="placeholder-panel"><div><span>Replace with Reel</span><strong>Minister White<br>Collection Story</strong></div></div>
+            </div>
+            <!-- Instagram placeholder 3: replace this card with the official Instagram blockquote embed when the Reel URL is ready. -->
+            <div class="reel-card is-placeholder">
+              <span class="reel-label">Instagram Reel · Placeholder</span>
+              <div class="placeholder-panel"><div><span>Replace with Reel</span><strong>Menswear<br>Festive Edit</strong></div></div>
+            </div>
+
+            <!-- YouTube placeholder: replace VIDEO_ID and the placeholder panel with the video title when ready. -->
+            <div class="youtube-card">
+              <span class="reel-label">YouTube · Placeholder</span>
+              <div class="youtube-frame">
+                <!-- <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Menswear campaign film" loading="lazy" allowfullscreen></iframe> -->
+                <div class="youtube-placeholder"><div><span>16:9 YouTube Showcase</span><strong>Menswear Campaign Film</strong></div></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="showcase" data-category="regional">
+          <div class="showcase-head">
+            <div>
+              <div class="showcase-index">Showcase 06</div>
+              <h3>Heritage &amp; Regional Retail</h3>
+              <span class="category-tag">Pothys · Sarathas · Sri Ganapathy Mart</span>
+            </div>
+            <div class="showcase-detail">
+              <p><strong>Scope</strong><br>Brand Strategy, Long-Form &amp; Short-Form Direction, YouTube &amp; Instagram Execution &amp; Boosting.</p>
+              <p><strong>Brief</strong><br>Multi-format video ecosystems and regional retail campaigns engineered for brand equity and showroom footfall.</p>
+            </div>
+          </div>
+
+          <div class="reel-grid">
+            <!-- YouTube placeholder 1: replace VIDEO_ID and the placeholder panel with the video title when ready. -->
+            <div class="youtube-card">
+              <span class="reel-label">YouTube · Placeholder</span>
+              <div class="youtube-frame">
+                <!-- <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Pothys Official YouTube video" loading="lazy" allowfullscreen></iframe> -->
+                <div class="youtube-placeholder"><div><span>16:9 YouTube Showcase</span><strong>Pothys Official YouTube</strong></div></div>
+              </div>
+            </div>
+            <!-- YouTube placeholder 2: replace VIDEO_ID and the placeholder panel with the video title when ready. -->
+            <div class="youtube-card">
+              <span class="reel-label">YouTube · Placeholder</span>
+              <div class="youtube-frame">
+                <!-- <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Regional retail film" loading="lazy" allowfullscreen></iframe> -->
+                <div class="youtube-placeholder"><div><span>16:9 YouTube Showcase</span><strong>Regional Retail Film</strong></div></div>
+              </div>
+            </div>
+
+            <!-- Instagram placeholder 1: replace this card with the official Instagram blockquote embed when the Reel URL is ready. -->
+            <div class="reel-card is-placeholder">
+              <span class="reel-label">Instagram Reel · Placeholder</span>
+              <div class="placeholder-panel"><div><span>Replace with Reel</span><strong>Regional Retail<br>Campaign</strong></div></div>
+            </div>
+            <!-- Instagram placeholder 2: replace this card with the official Instagram blockquote embed when the Reel URL is ready. -->
+            <div class="reel-card is-placeholder">
+              <span class="reel-label">Instagram Reel · Placeholder</span>
+              <div class="placeholder-panel"><div><span>Replace with Reel</span><strong>Sarathas · Trichy</strong></div></div>
+            </div>
+            <!-- Instagram placeholder 3: replace this card with the official Instagram blockquote embed when the Reel URL is ready. -->
+            <div class="reel-card is-placeholder">
+              <span class="reel-label">Instagram Reel · Placeholder</span>
+              <div class="placeholder-panel"><div><span>Replace with Reel</span><strong>Sri Ganapathy Mart<br>Coimbatore</strong></div></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="showcase" data-category="influencer">
+          <div class="showcase-head">
+            <div>
+              <div class="showcase-index">Showcase 07</div>
+              <h3>Influencer Campaigns</h3>
+              <span class="category-tag">Creator Partnerships &amp; Campaign Assets</span>
+            </div>
+            <div class="showcase-detail">
+              <p><strong>Scope</strong><br>Influencer Strategy, Creator Briefing, Content Direction, Campaign Execution &amp; Performance Amplification.</p>
+              <p><strong>Brief</strong><br>A space for creator-led films, campaign recaps, and supporting artefacts. Replace the placeholders with selected work and campaign materials.</p>
+            </div>
+          </div>
+
+          <div class="reel-grid">
+            <!-- Replace with an official Instagram embed or update the commented YouTube iframe with a video ID. -->
+            <div class="reel-card is-placeholder">
+              <span class="reel-label">Creator Campaign Video · Placeholder</span>
+              <div class="placeholder-panel"><div><span>Replace with Video</span><strong>Creator Campaign<br>Hero Film</strong></div></div>
+            </div>
+            <!-- Replace with an official Instagram embed or update the commented YouTube iframe with a video ID. -->
+            <div class="reel-card is-placeholder">
+              <span class="reel-label">Influencer Reel · Placeholder</span>
+              <div class="placeholder-panel"><div><span>Replace with Reel</span><strong>Creator Content<br>Spotlight</strong></div></div>
+            </div>
+            <!-- YouTube placeholder: replace VIDEO_ID and the placeholder panel with the video title when ready. -->
+            <div class="youtube-card">
+              <span class="reel-label">YouTube · Placeholder</span>
+              <div class="youtube-frame">
+                <!-- <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Influencer campaign video" loading="lazy" allowfullscreen></iframe> -->
+                <div class="youtube-placeholder"><div><span>16:9 YouTube Showcase</span><strong>Influencer Campaign Film</strong></div></div>
+              </div>
+            </div>
+            <!-- Artefact placeholder: replace with a campaign brief, creator list, report, or other approved visual asset. -->
+            <div class="reel-card is-placeholder">
+              <span class="reel-label">Campaign Artefact · Placeholder</span>
+              <div class="placeholder-panel"><div><span>Replace with Artefact</span><strong>Campaign Brief<br>or Results</strong></div></div>
+            </div>
+            <!-- Artefact placeholder: replace with an approved creator-content plan, storyboard, or campaign asset. -->
+            <div class="reel-card is-placeholder">
+              <span class="reel-label">Campaign Artefact · Placeholder</span>
+              <div class="placeholder-panel"><div><span>Replace with Artefact</span><strong>Creator Strategy<br>&amp; Content Plan</strong></div></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-kicker">The next chapter starts here</div>
+        <h2>Let’s build your brand's next standout campaign.</h2>
+        <div class="contact-actions">
+          <button class="button button-dark" id="copy-email" type="button" data-email="your.email@example.com">Copy Email</button>
+          <a class="button button-light" href="https://wa.me/919000000000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="button button-light" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <span>© <span id="year"></span> [YOUR NAME]. Independent creative leadership.</span>
+      <div class="footer-links">
+        <a href="#brands">Brands</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#campaigns">Campaigns</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="copy-toast" role="status" aria-live="polite">Copied!</div>
+
+  <script>
+    const filters = document.querySelectorAll(".filter-button");
+    const showcases = document.querySelectorAll(".showcase");
+
+    filters.forEach((button) => {
+      button.addEventListener("click", () => {
+        const selected = button.dataset.filter;
+
+        filters.forEach((filter) => {
+          filter.setAttribute("aria-pressed", String(filter === button));
+        });
+
+        showcases.forEach((showcase) => {
+          showcase.hidden = selected !== "all" && showcase.dataset.category !== selected;
+        });
+      });
+    });
+
+    const reelsToggle = document.getElementById("reels-toggle");
+    const daughtersGrid = document.getElementById("daughters-reels");
+    let extraReelsAdded = false;
+
+    reelsToggle.addEventListener("click", () => {
+      if (!extraReelsAdded) {
+        daughtersGrid.querySelectorAll(".reel-template").forEach((template) => {
+          daughtersGrid.insertBefore(template.content.cloneNode(true), template);
+        });
+        extraReelsAdded = true;
+
+        if (window.instgrm && window.instgrm.Embeds) {
+          window.instgrm.Embeds.process();
+        }
+      }
+
+      const expanded = reelsToggle.getAttribute("aria-expanded") === "true";
+      reelsToggle.setAttribute("aria-expanded", String(!expanded));
+      reelsToggle.textContent = expanded ? "View All 10 Reels +" : "Show Fewer Reels −";
+
+      daughtersGrid.querySelectorAll(".reel-card:nth-child(n+7)").forEach((card) => {
+        card.hidden = expanded;
+      });
+    });
+
+    const emailButton = document.getElementById("copy-email");
+    const toast = document.getElementById("copy-toast");
+    let toastTimer;
+
+    emailButton.addEventListener("click", async () => {
+      const email = emailButton.dataset.email;
+
+      try {
+        await navigator.clipboard.writeText(email);
+      } catch {
+        const temporaryInput = document.createElement("textarea");
+        temporaryInput.value = email;
+        temporaryInput.setAttribute("readonly", "");
+        temporaryInput.style.position = "absolute";
+        temporaryInput.style.left = "-9999px";
+        document.body.appendChild(temporaryInput);
+        temporaryInput.select();
+        document.execCommand("copy");
+        temporaryInput.remove();
+      }
+
+      toast.classList.add("is-visible");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 1800);
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script async src="//www.instagram.com/embed.js"></script>
+</body>
+</html>
